@@ -7,6 +7,8 @@
 Paste any public GitHub URL and get its purpose, architecture, tech stack, complexity, health, learning roadmap,
 improvement ideas, final-year-project fit and similar repositories, plus an AI assistant that has read the code.
 
+### 🚀 [Live demo → reposense-azure.vercel.app](https://reposense-azure.vercel.app)
+
 ![RepoSense dashboard](docs/dashboard.png)
 
 </div>
