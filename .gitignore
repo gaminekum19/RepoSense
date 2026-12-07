@@ -1,0 +1,12 @@
+node_modules
+dist
+dist-demo
+.env
+.env.local
+.vercel
+*.log
+.DS_Store
+tsconfig.tsbuildinfo
+scripts/.out
+.tools
+RepoSense.zip

@@ -1,0 +1,33 @@
+{
+  "name": "reposense",
+  "private": true,
+  "version": "1.0.0",
+  "description": "AI-powered GitHub repository intelligence platform",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "build:demo": "vite build --mode demo",
+    "preview": "vite preview",
+    "typecheck": "tsc -b",
+    "test": "node scripts/test.mjs",
+    "snapshots": "ENTRY=scripts/build-snapshots.ts vite build -c scripts/node.config.ts --logLevel error && node scripts/.out/build-snapshots.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "lucide-react": "^1.88.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.1",
+    "vite-plugin-singlefile": "^2.3.4"
+  }
+}
