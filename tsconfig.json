@@ -15,5 +15,5 @@
     "noUnusedParameters": true,
     "types": ["node"]
   },
-  "include": ["src", "api", "scripts", "tests", "vite.config.ts"]
+  "include": ["src", "api", "netlify", "scripts", "tests", "vite.config.ts"]
 }
