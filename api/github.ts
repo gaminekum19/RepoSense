@@ -28,9 +28,15 @@ export async function GET(req: Request): Promise<Response> {
   const token = process.env.GITHUB_TOKEN?.trim();
   if (token) headers.authorization = `Bearer ${token}`;
 
+  const url = `https://api.github.com/${pathname}${query ? `?${query}` : ''}`;
   let res: Response;
   try {
-    res = await fetch(`https://api.github.com/${pathname}${query ? `?${query}` : ''}`, { headers });
+    res = await fetch(url, { headers });
+    // An expired or revoked GITHUB_TOKEN should never take the site down: retry anonymously.
+    if (res.status === 401 && headers.authorization) {
+      delete headers.authorization;
+      res = await fetch(url, { headers });
+    }
   } catch {
     return json({ message: 'Could not reach GitHub' }, 502);
   }
